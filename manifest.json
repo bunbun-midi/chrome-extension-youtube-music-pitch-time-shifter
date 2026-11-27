@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Music Audio Controls",
+  "version": "1.1.0",
+  "description": "Floating audio controls for YouTube Music.",
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["youtube-music-controls.js"],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["pitch-processor.js"],
+      "matches": ["https://music.youtube.com/*"]
+    }
+  ]
+}
